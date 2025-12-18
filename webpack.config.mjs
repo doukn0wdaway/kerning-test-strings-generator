@@ -135,7 +135,9 @@ export default {
       template: './src/index.html',
       inject: true,
       base:
-        process.env.NODE_ENV === 'production' ? '/cs-portfolio-frontend/' : '/',
+        process.env.NODE_ENV === 'production'
+          ? '/kerning-test-strings-generator/'
+          : '/',
     }),
     new CleanWebpackPlugin(),
     new Dotenv({ silent: true, systemvars: true }),
